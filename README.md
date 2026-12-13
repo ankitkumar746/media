@@ -22,7 +22,7 @@ Only the folders a project needs exist. Current projects:
 | Folder | Project | Contents |
 | --- | --- | --- |
 | [`asyncPrompts/`](asyncPrompts) | [asyncPrompts](https://github.com/ankitkumar746/asyncPrompts) | README GIFs (`gif/`) |
-| [`utter/`](utter) | [utter](https://github.com/ankitkumar746/utter) | README demos (`svg/`, made by `svg/make.py`) |
+| [`utter/`](utter) | [utter](https://github.com/ankitkumar746/utter) | README demos (`svg/`, made by `svg/make.py` and `svg/make_demo.py`) |
 
 ## Files
 
