@@ -24,6 +24,14 @@ Only the folders a project needs exist. Current projects:
 | [`asyncPrompts/`](asyncPrompts) | [asyncPrompts](https://github.com/ankitkumar746/asyncPrompts) | README GIFs (`gif/`) |
 | [`utter/`](utter) | [utter](https://github.com/ankitkumar746/utter) | README demos (`svg/`, made by `svg/make.py`) |
 
+## Files
+
+- **Names:** lowercase-kebab, saying what the file shows (`topics.gif`,
+  `sidebar-dark.png`).
+- **Size:** keep GIFs small (a few MB at most; trim length, frame rate and
+  colours), since a README loads every one of them on each visit. Prefer
+  `svg/` for diagrams and `png/` for still screenshots.
+
 ## Linking a file
 
 Link files at a fixed commit, not at `main`, so a re-recorded file gets a new
