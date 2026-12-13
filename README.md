@@ -22,6 +22,7 @@ Only the folders a project needs exist. Current projects:
 | Folder | Project | Contents |
 | --- | --- | --- |
 | [`asyncPrompts/`](asyncPrompts) | [asyncPrompts](https://github.com/ankitkumar746/asyncPrompts) | README GIFs (`gif/`) |
+| [`utter/`](utter) | [utter](https://github.com/ankitkumar746/utter) | README demos (`svg/`, made by `svg/make.py`) |
 
 ## Linking a file
 
@@ -41,4 +42,4 @@ https://raw.githubusercontent.com/ankitkumar746/media/<commit>/<project>/<kind>/
 ## Licence
 
 Each project's files are under that project's licence (asyncPrompts:
-Apache-2.0).
+Apache-2.0; utter: AGPL-3.0-or-later).

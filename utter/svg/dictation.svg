@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="360" viewBox="0 0 720 360" role="img" aria-label="utter dictation: hold Right Option, speak, let go, and the text is typed where the cursor is">
+<title>utter: hold Right Option, speak, let go</title>
+<style>
+  text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+  .capsule { opacity: 0; animation: capsule 10s linear infinite; }
+  @keyframes capsule { 0%, 10.00% { opacity: 0; } 11.50%, 49.00% { opacity: 1; } 50.00%, 100% { opacity: 0; } }
+  .bars { animation: bars 10s steps(1) infinite; }
+  @keyframes bars { 0% { opacity: 1; } 44.00% { opacity: 0; } 100% { opacity: 0; } }
+  .dots { opacity: 0; animation: dots 10s steps(1) infinite; }
+  @keyframes dots { 0% { opacity: 0; } 44.00% { opacity: 1; } 50.00% { opacity: 0; } }
+  .bar { transform-box: fill-box; transform-origin: center; animation: talk .55s ease-in-out infinite alternate, none; }
+  @keyframes talk { from { transform: scaleY(.15); } to { transform: scaleY(1); } }
+  .dot { animation: pulse .6s ease-in-out infinite alternate, none; }
+  @keyframes pulse { from { opacity: .25; } to { opacity: 1; } }
+  .typed { animation: type 10s steps(51) infinite; }
+  @keyframes type { 0%, 50.00% { width: 0; } 66.00%, 100% { width: 720px; } }
+  .sentence { animation: fade 10s linear infinite; }
+  @keyframes fade { 0%, 93.00% { opacity: 1; } 100% { opacity: 0; } }
+  .caret { animation: caret 10s linear infinite, blink 1s steps(1) infinite; }
+  @keyframes caret { 0%, 50.00% { transform: translateX(0); } 66.00% { transform: translateX(var(--end)); } 93.00%, 99.9% { transform: translateX(var(--end)); opacity: 1; } 100% { transform: translateX(0); } }
+  @keyframes blink { 50% { opacity: 0; } }
+  .key { animation: key 10s steps(1) infinite; }
+  @keyframes key { 0% { transform: translateY(0); } 10.00% { transform: translateY(3px); } 44.00% { transform: translateY(0); } }
+  .keyface { animation: keyface 10s steps(1) infinite; }
+  @keyframes keyface { 0% { fill: #fdfdfd; } 10.00% { fill: #d9ecf0; } 44.00% { fill: #fdfdfd; } }
+  .hint { animation: hint 10s steps(1) infinite; }
+  @keyframes hint { 0% { opacity: 0; } 10.00% { opacity: 1; } 44.00% { opacity: 0; } }
+</style>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e9eef5"/><stop offset="1" stop-color="#dfe3f3"/></linearGradient>
+  <clipPath id="reveal"><rect class="typed" x="64" y="98" width="0" height="44"/></clipPath>
+  <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="6" stdDeviation="10" flood-opacity=".14"/></filter>
+</defs>
+<rect width="720" height="360" rx="16" fill="url(#bg)"/>
+<g filter="url(#shadow)">
+  <rect x="32" y="28" width="656" height="210" rx="12" fill="#fff"/>
+</g>
+<rect x="32" y="28" width="656" height="34" rx="12" fill="#f4f5f8"/>
+<rect x="32" y="50" width="656" height="12" fill="#f4f5f8"/>
+<circle cx="54" cy="45" r="6" fill="#ff5f57"/><circle cx="74" cy="45" r="6" fill="#febc2e"/><circle cx="94" cy="45" r="6" fill="#28c840"/>
+<text x="360.0" y="50" text-anchor="middle" font-size="13" fill="#888">Untitled</text>
+<g class="sentence">
+  <text x="64" y="128" font-size="22" fill="#1d1d1f" clip-path="url(#reveal)">Let&#x27;s move the design review to Thursday afternoon.</text>
+</g>
+<rect class="caret" x="62" y="107" width="2" height="27" fill="#1d1d1f" style="--end: 498px"/>
+<g class="key">
+  <rect x="548" y="232" width="118" height="46" rx="9" fill="#c5c9d3"/>
+  <rect class="keyface" x="548" y="229" width="118" height="44" rx="9" fill="#fdfdfd" stroke="#c5c9d3"/>
+  <text x="607" y="257" text-anchor="middle" font-size="16" fill="#333">right ⌥</text>
+</g>
+<text class="hint" x="607" y="296" text-anchor="middle" font-size="13" fill="#555">holding… speak</text>
+<g class="capsule">
+  <rect x="232.5" y="277.0" width="255.0" height="57.0" rx="28.5" fill="rgba(28,28,32,.94)" stroke="#464650" stroke-width="1.5"/>
+  <path d="M256.92,292.54 L256.92,308.38 A10.08,10.08 0 0 0 277.08,308.38 M277.08,292.54 L277.08,318.46" fill="none" stroke="#ffffff" stroke-width="4.32" stroke-linecap="round"/><rect x="260.52" y="301.18" width="2.88" height="5.76" rx="1.44" fill="#ffffff"/><rect x="265.56" y="298.66" width="2.88" height="10.80" rx="1.44" fill="#ffffff"/><rect x="270.60" y="300.46" width="2.88" height="7.20" rx="1.44" fill="#ffffff"/>
+  <g class="bars"><rect class="bar" x="303.0" y="290.5" width="6.0" height="30.0" rx="3.0" fill="#1896a0" style="animation-delay:-0.00s, 0s"/><rect class="bar" x="321.0" y="290.5" width="6.0" height="30.0" rx="3.0" fill="#2895ac" style="animation-delay:-0.37s, 0s"/><rect class="bar" x="339.0" y="290.5" width="6.0" height="30.0" rx="3.0" fill="#3894b8" style="animation-delay:-0.74s, 0s"/><rect class="bar" x="357.0" y="290.5" width="6.0" height="30.0" rx="3.0" fill="#4792c4" style="animation-delay:-0.01s, 0s"/><rect class="bar" x="375.0" y="290.5" width="6.0" height="30.0" rx="3.0" fill="#5791d0" style="animation-delay:-0.38s, 0s"/><rect class="bar" x="393.0" y="290.5" width="6.0" height="30.0" rx="3.0" fill="#6790db" style="animation-delay:-0.75s, 0s"/><rect class="bar" x="411.0" y="290.5" width="6.0" height="30.0" rx="3.0" fill="#768ee7" style="animation-delay:-0.02s, 0s"/><rect class="bar" x="429.0" y="290.5" width="6.0" height="30.0" rx="3.0" fill="#868df3" style="animation-delay:-0.39s, 0s"/><rect class="bar" x="447.0" y="290.5" width="6.0" height="30.0" rx="3.0" fill="#968cff" style="animation-delay:-0.76s, 0s"/></g>
+  <g class="dots"><circle class="dot" cx="360.0" cy="305.5" r="4.5" fill="#fff" style="animation-delay:0.00s, 0s"/><circle class="dot" cx="378.0" cy="305.5" r="4.5" fill="#fff" style="animation-delay:0.15s, 0s"/><circle class="dot" cx="396.0" cy="305.5" r="4.5" fill="#fff" style="animation-delay:0.30s, 0s"/></g>
+</g>
+</svg>

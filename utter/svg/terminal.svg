@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="400" viewBox="0 0 880 400" role="img" aria-label="utter in a terminal: utter status, utter transcribe on a sample clip, utter clients add">
+<title>utter in a terminal</title>
+<style>
+  text { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: 14px; white-space: pre; }
+  .w0 { animation: w0 14s steps(12) infinite; } @keyframes w0 { 0%, 4.29% { width: 0; } 8.14%, 100% { width: 880px; } }
+.l0 { opacity: 0; animation: l0 14s steps(1) infinite; } @keyframes l0 { 0% { opacity: 0; } 4.29% { opacity: 1; } 97.14% { opacity: 0; } }
+.l1 { opacity: 0; animation: l1 14s steps(1) infinite; } @keyframes l1 { 0% { opacity: 0; } 13.57% { opacity: 1; } 97.14% { opacity: 0; } }
+.l2 { opacity: 0; animation: l2 14s steps(1) infinite; } @keyframes l2 { 0% { opacity: 0; } 13.57% { opacity: 1; } 97.14% { opacity: 0; } }
+.l3 { opacity: 0; animation: l3 14s steps(1) infinite; } @keyframes l3 { 0% { opacity: 0; } 13.57% { opacity: 1; } 97.14% { opacity: 0; } }
+.l4 { opacity: 0; animation: l4 14s steps(1) infinite; } @keyframes l4 { 0% { opacity: 0; } 13.57% { opacity: 1; } 97.14% { opacity: 0; } }
+.l5 { opacity: 0; animation: l5 14s steps(1) infinite; } @keyframes l5 { 0% { opacity: 0; } 13.57% { opacity: 1; } 97.14% { opacity: 0; } }
+.l6 { opacity: 0; animation: l6 14s steps(1) infinite; } @keyframes l6 { 0% { opacity: 0; } 13.57% { opacity: 1; } 97.14% { opacity: 0; } }
+.l7 { opacity: 0; animation: l7 14s steps(1) infinite; } @keyframes l7 { 0% { opacity: 0; } 13.57% { opacity: 1; } 97.14% { opacity: 0; } }
+.l8 { opacity: 0; animation: l8 14s steps(1) infinite; } @keyframes l8 { 0% { opacity: 0; } 13.57% { opacity: 1; } 97.14% { opacity: 0; } }
+.w9 { animation: w9 14s steps(55) infinite; } @keyframes w9 { 0%, 24.29% { width: 0; } 35.71%, 100% { width: 880px; } }
+.l9 { opacity: 0; animation: l9 14s steps(1) infinite; } @keyframes l9 { 0% { opacity: 0; } 24.29% { opacity: 1; } 97.14% { opacity: 0; } }
+.l10 { opacity: 0; animation: l10 14s steps(1) infinite; } @keyframes l10 { 0% { opacity: 0; } 44.29% { opacity: 1; } 97.14% { opacity: 0; } }
+.w11 { animation: w11 14s steps(23) infinite; } @keyframes w11 { 0%, 52.86% { width: 0; } 60.25%, 100% { width: 880px; } }
+.l11 { opacity: 0; animation: l11 14s steps(1) infinite; } @keyframes l11 { 0% { opacity: 0; } 52.86% { opacity: 1; } 97.14% { opacity: 0; } }
+.l12 { opacity: 0; animation: l12 14s steps(1) infinite; } @keyframes l12 { 0% { opacity: 0; } 64.29% { opacity: 1; } 97.14% { opacity: 0; } }
+.l13 { opacity: 0; animation: l13 14s steps(1) infinite; } @keyframes l13 { 0% { opacity: 0; } 64.29% { opacity: 1; } 97.14% { opacity: 0; } }
+</style>
+<rect width="880" height="400" rx="12" fill="#0d1117"/>
+<rect width="880" height="34" rx="12" fill="#161b22"/><rect y="22" width="880" height="12" fill="#161b22"/>
+<circle cx="22" cy="17" r="6" fill="#ff5f57"/><circle cx="42" cy="17" r="6" fill="#febc2e"/><circle cx="62" cy="17" r="6" fill="#28c840"/>
+<text x="440.0" y="22" text-anchor="middle" fill="#8b949e" style="font-size:12px">~/utter</text>
+<text x="24" y="62" class="l0"><tspan fill="#7ee787">❯</tspan> </text><clipPath id="c0"><rect class="w0" x="44" y="46" width="0" height="22"/></clipPath><text x="44" y="62" class="l0" clip-path="url(#c0)" fill="#e6edf3">utter status</text>
+<text x="24" y="84" class="l1" fill="#9da7b3" xml:space="preserve">utter      <tspan fill="#3fb950">●</tspan> running (pid 74671)</text>
+<text x="24" y="106" class="l2" fill="#9da7b3" xml:space="preserve">at login   <tspan fill="#3fb950">●</tspan> enabled</text>
+<text x="24" y="128" class="l3" fill="#9da7b3" xml:space="preserve">dictation  on — Microphone ✓ · Input Monitoring ✓ · Accessibility ✓</text>
+<text x="24" y="150" class="l4" fill="#9da7b3" xml:space="preserve">utter 0.1.0 (build 583988cdec4c): ready</text>
+<text x="24" y="172" class="l5" fill="#9da7b3" xml:space="preserve">  model      parakeet-unified-en-0.6b-Q8_0, loaded, on the GPU</text>
+<text x="24" y="194" class="l6" fill="#9da7b3" xml:space="preserve">  busy       no</text>
+<text x="24" y="216" class="l7" fill="#9da7b3" xml:space="preserve">  speed      202 ms per second of audio, over the last 50 jobs</text>
+<text x="24" y="238" class="l8" fill="#9da7b3" xml:space="preserve">  socket     ~/.utter/utter.sock</text>
+<text x="24" y="260" class="l9"><tspan fill="#7ee787">❯</tspan> </text><clipPath id="c9"><rect class="w9" x="44" y="244" width="0" height="22"/></clipPath><text x="44" y="260" class="l9" clip-path="url(#c9)" fill="#e6edf3">utter transcribe tests/golden/public/1284-1181-0007.wav</text>
+<text x="24" y="282" class="l10" fill="#e6edf3" xml:space="preserve">she poured into the dish a quantity from each of these bottles.</text>
+<text x="24" y="304" class="l11"><tspan fill="#7ee787">❯</tspan> </text><clipPath id="c11"><rect class="w11" x="44" y="288" width="0" height="22"/></clipPath><text x="44" y="304" class="l11" clip-path="url(#c11)" fill="#e6edf3">utter clients add myapp</text>
+<text x="24" y="326" class="l12" fill="#9da7b3" xml:space="preserve">Client &#x27;myapp&#x27; added. Its token is in ~/.utter/clients/myapp.token (readable only by you).</text>
+<text x="24" y="348" class="l13" fill="#9da7b3" xml:space="preserve">The app reads that file and sends `Authorization: Bearer &lt;token&gt;`; see docs/integration.md.</text>
+</svg>
