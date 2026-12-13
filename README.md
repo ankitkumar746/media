@@ -1,8 +1,44 @@
-# asyncPrompts-media
+# media
 
-The GIFs shown in the [asyncPrompts](https://github.com/ankitkumar746/asyncPrompts)
-README. They live here so re-recording them doesn't grow the main repository.
+Images, GIFs and other files shown in the READMEs and docs of my projects.
+They live here so that re-recording a GIF or swapping a screenshot never
+grows the projects' own repositories.
 
-Recorded with `npm run media` and published with `npm run media:publish` in
-asyncPrompts; the README links each GIF at a fixed commit of this repo.
-Same licence as asyncPrompts (Apache-2.0).
+## Layout
+
+One folder per project, named like its repository, and inside it one folder
+per kind of file:
+
+```
+<project>/
+  gif/     animated demos
+  png/     screenshots and raster images
+  svg/     diagrams, logos, icons
+  video/   mp4 / webm clips
+```
+
+Only the folders a project needs exist. Current projects:
+
+| Folder | Project | Contents |
+| --- | --- | --- |
+| [`asyncPrompts/`](asyncPrompts) | [asyncPrompts](https://github.com/ankitkumar746/asyncPrompts) | README GIFs (`gif/`) |
+
+## Linking a file
+
+Link files at a fixed commit, not at `main`, so a re-recorded file gets a new
+URL and no cache (GitHub's image proxy included) shows a stale one:
+
+```
+https://raw.githubusercontent.com/ankitkumar746/media/<commit>/<project>/<kind>/<file>
+```
+
+## Adding a project
+
+1. Create `<project>/<kind>/` and add the files.
+2. Add a row to the table above.
+3. Commit, push, and link the files at that commit from the project.
+
+## Licence
+
+Each project's files are under that project's licence (asyncPrompts:
+Apache-2.0).
